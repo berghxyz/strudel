@@ -1,0 +1,21 @@
+setcpm(160/4)
+
+$: s("supersaw")
+  .note("<A3 F#3 B3 D4>")
+  .chop(8)
+  .delay(.35)
+  .room(.8)
+  .coarse(3)
+._scope()  
+
+// $: s("beats/2").fit()
+// ._scope()
+
+$: s("bd*4")
+.hpf(50)
+._scope()
+
+// all(x=>x
+//      // .lpf(6000)
+//      .hpf(6000)
+// )
